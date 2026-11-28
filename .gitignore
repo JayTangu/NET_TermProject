@@ -1,0 +1,8 @@
+# 開發測試產生的 Python cache 與下載結果不納入原始碼版本。
+tests/__pycache__/
+output/
+new_downloads/
+depth3_demo/
+phase6_demo/
+phase6_jpg_demo/
+.previous_layout/

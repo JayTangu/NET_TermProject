@@ -1,0 +1,21 @@
+test_actual_depth_directories_in_one_run (__main__.Phase4.test_actual_depth_directories_in_one_run) ... ok
+test_actual_windows_console (__main__.Phase4.test_actual_windows_console) ... ok
+test_aliases_do_not_double_count (__main__.Phase4.test_aliases_do_not_double_count) ... ok
+test_chunked_reports_decoded_body_bytes (__main__.Phase4.test_chunked_reports_decoded_body_bytes) ... ok
+test_connecting_and_zero_speed_eta_na (__main__.Phase4.test_connecting_and_zero_speed_eta_na) ... ok
+test_depth_one_does_not_create_depth_two (__main__.Phase4.test_depth_one_does_not_create_depth_two) ... ok
+test_depth_zero_uses_output_root (__main__.Phase4.test_depth_zero_uses_output_root) ... ok
+test_empty_object_no_division_by_zero (__main__.Phase4.test_empty_object_no_division_by_zero) ... ok
+test_existing_same_depth_is_preserved (__main__.Phase4.test_existing_same_depth_is_preserved) ... ok
+test_failed_child_traffic_is_not_saved_capacity (__main__.Phase4.test_failed_child_traffic_is_not_saved_capacity) ... ok
+test_interactive_defaults_get_depth_zero_and_progress (__main__.Phase4.test_interactive_defaults_get_depth_zero_and_progress) ... ok
+test_known_length_live_percent_speed_eta (__main__.Phase4.test_known_length_live_percent_speed_eta) ... ok
+test_live_overall_counts_capacity_and_elapsed (__main__.Phase4.test_live_overall_counts_capacity_and_elapsed) ... ok
+test_skipped_object_has_explicit_status (__main__.Phase4.test_skipped_object_has_explicit_status) ... ok
+test_truncated_root_is_not_completed (__main__.Phase4.test_truncated_root_is_not_completed) ... ok
+test_unknown_length_uses_na (__main__.Phase4.test_unknown_length_uses_na) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 11.367s
+
+OK

@@ -1,0 +1,55 @@
+test_bfs_depth_minimum_and_cross_layer_rewrite (__main__.Phase6.test_bfs_depth_minimum_and_cross_layer_rewrite) ... ok
+test_cross_worker_redirect_cycle_terminates (__main__.Phase6.test_cross_worker_redirect_cycle_terminates) ... ok
+test_ctrl_break_four_workers_resume (__main__.Phase6.test_ctrl_break_four_workers_resume) ... ok
+test_filter_parameter_conflict_preserves_files (__main__.Phase6.test_filter_parameter_conflict_preserves_files) ... ok
+test_filtered_html_truncation_is_failure (__main__.Phase6.test_filtered_html_truncation_is_failure) ... ok
+test_filtered_redirect_reuse_counts_exclusion_once (__main__.Phase6.test_filtered_redirect_reuse_counts_exclusion_once) ... ok
+test_force_kill_four_workers_resume (__main__.Phase6.test_force_kill_four_workers_resume) ... ok
+test_interactive_advanced_matches_cli (__main__.Phase6.test_interactive_advanced_matches_cli) ... ok
+test_jpg_only_keeps_discovery_through_css_and_pages (__main__.Phase6.test_jpg_only_keeps_discovery_through_css_and_pages) ... ok
+test_known_size_binary_excluded_before_body (__main__.Phase6.test_known_size_binary_excluded_before_body) ... ok
+test_max_size_chunked_inclusive_boundary (__main__.Phase6.test_max_size_chunked_inclusive_boundary) ... ok
+test_max_size_close_inclusive_boundary (__main__.Phase6.test_max_size_close_inclusive_boundary) ... ok
+test_max_size_length_inclusive_boundary (__main__.Phase6.test_max_size_length_inclusive_boundary) ... ok
+test_mime_primary_extension_fallback_and_extensionless (__main__.Phase6.test_mime_primary_extension_fallback_and_extensionless) ... ok
+test_min_size_chunked_strict_boundary (__main__.Phase6.test_min_size_chunked_strict_boundary) ... ok
+test_min_size_close_strict_boundary (__main__.Phase6.test_min_size_close_strict_boundary) ... ok
+test_min_size_length_strict_boundary (__main__.Phase6.test_min_size_length_strict_boundary) ... ok
+test_oversize_navigation_still_discovers_targets (__main__.Phase6.test_oversize_navigation_still_discovers_targets) ... ok
+test_queue_waits_for_new_resources (__main__.Phase6.test_queue_waits_for_new_resources) ... ok
+test_redirect_prefix_transfers_waiters (__main__.Phase6.test_redirect_prefix_transfers_waiters) ... ok
+test_reject_missing_value (__main__.Phase6.test_reject_missing_value) ... ok
+test_reject_range_equal (__main__.Phase6.test_reject_range_equal) ... ok
+test_reject_range_inverted (__main__.Phase6.test_reject_range_inverted) ... ok
+test_reject_size_decimal (__main__.Phase6.test_reject_size_decimal) ... ok
+test_reject_size_negative (__main__.Phase6.test_reject_size_negative) ... ok
+test_reject_size_overflow (__main__.Phase6.test_reject_size_overflow) ... ok
+test_reject_size_unit (__main__.Phase6.test_reject_size_unit) ... ok
+test_reject_size_unit_overflow (__main__.Phase6.test_reject_size_unit_overflow) ... ok
+test_reject_threads_decimal (__main__.Phase6.test_reject_threads_decimal) ... ok
+test_reject_threads_duplicate (__main__.Phase6.test_reject_threads_duplicate) ... ok
+test_reject_threads_negative (__main__.Phase6.test_reject_threads_negative) ... ok
+test_reject_threads_overflow (__main__.Phase6.test_reject_threads_overflow) ... ok
+test_reject_threads_zero (__main__.Phase6.test_reject_threads_zero) ... ok
+test_reject_type_list (__main__.Phase6.test_reject_type_list) ... ok
+test_reject_type_path (__main__.Phase6.test_reject_type_path) ... ok
+test_restart_filters_preserves_unrelated_files (__main__.Phase6.test_restart_filters_preserves_unrelated_files) ... ok
+test_resume_filters_and_threads_loaded_no_requests (__main__.Phase6.test_resume_filters_and_threads_loaded_no_requests) ... ok
+test_resume_missing_target_rediscovers_from_filtered_html (__main__.Phase6.test_resume_missing_target_rediscovers_from_filtered_html) ... ok
+test_resume_restores_policy_skipped_statistics (__main__.Phase6.test_resume_restores_policy_skipped_statistics) ... ok
+test_same_target_redirects_shared_in_flight (__main__.Phase6.test_same_target_redirects_shared_in_flight) ... ok
+test_shared_redirect_failure_marks_waiters (__main__.Phase6.test_shared_redirect_failure_marks_waiters) ... ok
+test_threads_four (__main__.Phase6.test_threads_four) ... ok
+test_threads_one (__main__.Phase6.test_threads_one) ... ok
+test_threads_two (__main__.Phase6.test_threads_two) ... ok
+test_three_worker_redirect_cycle_terminates (__main__.Phase6.test_three_worker_redirect_cycle_terminates) ... ok
+test_type_and_min_max_apply_together (__main__.Phase6.test_type_and_min_max_apply_together) ... ok
+test_unknown_size_binary_stops_when_over_maximum (__main__.Phase6.test_unknown_size_binary_stops_when_over_maximum) ... ok
+test_version_one_manifest_resume_compatible (__main__.Phase6.test_version_one_manifest_resume_compatible) ... ok
+test_zero_maximum_keeps_empty_binary (__main__.Phase6.test_zero_maximum_keeps_empty_binary) ... ok
+test_zero_minimum_excludes_empty_binary (__main__.Phase6.test_zero_minimum_excludes_empty_binary) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 14.037s
+
+OK

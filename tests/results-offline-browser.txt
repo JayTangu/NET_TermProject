@@ -1,0 +1,7 @@
+Offline browser validation - 2026-11-27 Asia/Taipei
+Browser: Microsoft Edge headless; DNS blocked using MAP * ~NOTFOUND.
+Fixture HTTP server stopped before browser launch.
+PASS: local PNG naturalWidth=1; stylesheet background color; imported CSS color; external JS executed.
+Teacher file: output\depth_0\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+Teacher screenshot: tests/offline-teacher.png (generated for visual review).
+Visual review completed after directory reorganization: both teacher-page icons are visible.

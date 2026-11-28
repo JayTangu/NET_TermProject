@@ -1,0 +1,16 @@
+Stage 2 remote validation - 2026-11-27 Asia/Taipei
+Command: downloader.exe http://hsccl.mooo.com/index.htm output_phase2
+exit=0
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\output_phase2\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 3
+Saved bytes: 116897
+Received bytes: 116811
+Failed objects/rewrites: 0
+Skipped resources: 0
+Elapsed seconds: 0.555
+
+
+Local image verified: h_hsccl.mooo.com\d_images\f_image_icon~f1d220ee8da26ef99.png bytes=85162
+Local image verified: h_hsccl.mooo.com\d_images\f_doc_icon~fad3320fd5893a3e8.png bytes=31000
+doc_icon.png SHA-256 matches independent direct download: edc776d97a1527e323d62599861cd70875d1578e2f49aaeb546ae05986409ced

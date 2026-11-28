@@ -1,0 +1,38 @@
+test_bare_href_preserved (__main__.Phase2.test_bare_href_preserved) ... ok
+test_base_entities_and_missing_links (__main__.Phase2.test_base_entities_and_missing_links) ... ok
+test_css_escape_and_quoted_parenthesis (__main__.Phase2.test_css_escape_and_quoted_parenthesis) ... ok
+test_css_root_and_original_preserved (__main__.Phase2.test_css_root_and_original_preserved) ... ok
+test_explicit_text_plain_not_html (__main__.Phase2.test_explicit_text_plain_not_html) ... ok
+test_extensionless_html_and_css (__main__.Phase2.test_extensionless_html_and_css) ... ok
+test_external_css_resource_policy (__main__.Phase2.test_external_css_resource_policy) ... ok
+test_external_resource_redirect_blocked (__main__.Phase2.test_external_resource_redirect_blocked) ... ok
+test_external_resources_not_fetched (__main__.Phase2.test_external_resources_not_fetched) ... ok
+test_failed_resources_keep_online_reference (__main__.Phase2.test_failed_resources_keep_online_reference) ... ok
+test_fragment_and_query_identity (__main__.Phase2.test_fragment_and_query_identity) ... ok
+test_frame_resources_and_cycles (__main__.Phase2.test_frame_resources_and_cycles) ... ok
+test_generic_mime_extension_fallback (__main__.Phase2.test_generic_mime_extension_fallback) ... ok
+test_html_quotes_case_relative_and_duplicates (__main__.Phase2.test_html_quotes_case_relative_and_duplicates) ... ok
+test_https_references_and_base (__main__.Phase2.test_https_references_and_base) ... ok
+test_ignore_comments_script_and_raw_text (__main__.Phase2.test_ignore_comments_script_and_raw_text) ... ok
+test_inline_style_and_style_block (__main__.Phase2.test_inline_style_and_style_block) ... ok
+test_inline_unquoted_style_attribute (__main__.Phase2.test_inline_unquoted_style_attribute) ... ok
+test_intermediate_redirect_alias_mapping (__main__.Phase2.test_intermediate_redirect_alias_mapping) ... ok
+test_literal_spaces_and_unicode_resource (__main__.Phase2.test_literal_spaces_and_unicode_resource) ... ok
+test_no_files_escape_output (__main__.Phase2.test_no_files_escape_output) ... ok
+test_non_network_schemes_preserved (__main__.Phase2.test_non_network_schemes_preserved) ... ok
+test_redirect_alias_does_not_fetch_completed_object (__main__.Phase2.test_redirect_alias_does_not_fetch_completed_object) ... ok
+test_relative_css_urls_use_redirect_destination (__main__.Phase2.test_relative_css_urls_use_redirect_destination) ... ok
+test_resource_directory_junction_rejected (__main__.Phase2.test_resource_directory_junction_rejected) ... ok
+test_same_host_other_port_allowed (__main__.Phase2.test_same_host_other_port_allowed) ... ok
+test_srcset (__main__.Phase2.test_srcset) ... ok
+test_srcset_data_without_descriptor (__main__.Phase2.test_srcset_data_without_descriptor) ... ok
+test_statistics_exclude_original_copies (__main__.Phase2.test_statistics_exclude_original_copies) ... ok
+test_storage_identity_unit (__main__.Phase2.test_storage_identity_unit) ... ok
+test_style_entity_hex_url (__main__.Phase2.test_style_entity_hex_url) ... ok
+test_stylesheet_import_cycle_and_font (__main__.Phase2.test_stylesheet_import_cycle_and_font) ... ok
+test_teacher_like_icons_and_depth_zero (__main__.Phase2.test_teacher_like_icons_and_depth_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 11.269s
+
+OK

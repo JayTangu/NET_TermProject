@@ -1,0 +1,213 @@
+Actual-depth layout acceptance - 2026-11-27 Asia/Taipei
+One --depth 2 run must produce root depth 0, depth_1 and depth_2.
+output
+exit=0
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\output
+[Connecting] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=0.0s speed=0.0B/s active=1 pending=0 errors=0 skipped=0 phase=Downloading
+OVERALL files=0 saved=0B received=0B elapsed=0.3s speed=0.0B/s active=1 pending=0 errors=0 skipped=0 phase=Downloading
+[Pending] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: f_doc_icon~fad3320fd5893a3e8.png | HTTP: 200 | Type: image/png
+  Bytes: 31000/31000 | Progress: 100.0% | Speed: 290771.8 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: f_image_icon~f1d220ee8da26ef99.png | HTTP: 200 | Type: image/png
+  Bytes: 85162/85162 | Progress: 100.0% | Speed: 505825.5 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: f_index~f6beb155d290e60e5.htm | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 1945.9 B/s | ETA: 0.0s
+OVERALL files=3 saved=116811B received=116811B elapsed=0.6s speed=189088.4B/s active=1 pending=1 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: f_animals~f5a4b25ea3cce87dc.htm | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 7227.9 B/s | ETA: 0.0s
+[Completed] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: f_docs~fde904a6c2cef8eae.htm | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 3735.3 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: f_images~f688cb1124ba9a71f.htm | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 6962.0 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=6 saved=118250B received=118250B elapsed=0.9s speed=127265.3B/s active=1 pending=4 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: f_docx~fbc453c6dbe106787.htm | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 5494.7 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 7576.2 B/s | ETA: 0.0s
+[Connecting] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 5262.9 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: f_pptx~f63f04e93e5a9d375.htm | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 5912.4 B/s | ETA: 0.0s
+OVERALL files=10 saved=120548B received=120548B elapsed=1.3s speed=96156.4B/s active=1 pending=3 errors=0 skipped=0 phase=Downloading
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 452352/751920 | Progress: 60.2% | Speed: 1938782.2 B/s | ETA: 0.2s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: f_pdf~fd58b3b833a33a34b.htm | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 5750.4 B/s | ETA: 0.0s
+OVERALL files=11 saved=121079B received=573431B elapsed=1.6s speed=365318.2B/s active=1 pending=2 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 2728769.2 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 1346084.8 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 101952/431127 | Progress: 23.6% | Speed: 879414.3 B/s | ETA: 0.4s
+OVERALL files=13 saved=1080353B received=1182305B elapsed=1.9s speed=628247.1B/s active=1 pending=0 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 2317148.4 B/s | ETA: 0.0s
+OVERALL files=14 saved=1512296B received=1511480B elapsed=2.0s speed=757348.5B/s active=0 pending=0 errors=0 skipped=0 phase=Completed
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\output\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 14
+Saved bytes: 1512296
+Received bytes: 1511480
+Failed objects/rewrites: 0
+Skipped objects: 0
+Elapsed seconds: 1.996
+
+
+PASS: actual depth 0 has 3 files.
+PASS: actual depth 1 has 2 files.
+PASS: actual depth 2 has 9 files.
+PASS: all 13 rewritten local references resolve, including links between depth folders.
+new_downloads
+exit=0
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\new_downloads
+[Connecting] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=0.0s speed=0.0B/s active=1 pending=0 errors=0 skipped=0 phase=Downloading
+[Pending] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: f_doc_icon~fad3320fd5893a3e8.png | HTTP: 200 | Type: image/png
+  Bytes: 31000/31000 | Progress: 100.0% | Speed: 414790.6 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: f_image_icon~f1d220ee8da26ef99.png | HTTP: 200 | Type: image/png
+  Bytes: 85162/85162 | Progress: 100.0% | Speed: 690738.1 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: f_index~f6beb155d290e60e5.htm | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 7673.2 B/s | ETA: 0.0s
+OVERALL files=3 saved=116811B received=116811B elapsed=0.3s speed=368773.6B/s active=1 pending=1 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: f_animals~f5a4b25ea3cce87dc.htm | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 5320.9 B/s | ETA: 0.0s
+[Completed] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: f_docs~fde904a6c2cef8eae.htm | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 7249.9 B/s | ETA: 0.0s
+[Connecting] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: f_images~f688cb1124ba9a71f.htm | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 7980.5 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 13485.5 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 6422.0 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=8 saved=119434B received=119434B elapsed=0.6s speed=189782.4B/s active=1 pending=5 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: f_docx~fbc453c6dbe106787.htm | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 8575.2 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 14352/751920 | Progress: 1.9% | Speed: 124125.4 B/s | ETA: 5.9s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: f_pdf~fd58b3b833a33a34b.htm | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 6195.7 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: f_pptx~f63f04e93e5a9d375.htm | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 11365.8 B/s | ETA: 0.0s
+OVERALL files=11 saved=121079B received=135431B elapsed=0.9s speed=144003.2B/s active=1 pending=2 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 2824228.3 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 43552/207354 | Progress: 21.0% | Speed: 268987.8 B/s | ETA: 0.6s
+OVERALL files=12 saved=872999B received=916551B elapsed=1.3s speed=731479.2B/s active=1 pending=1 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 817472.7 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 166192/431127 | Progress: 38.5% | Speed: 752695.8 B/s | ETA: 0.4s
+OVERALL files=13 saved=1080353B received=1246545B elapsed=1.6s speed=796227.8B/s active=1 pending=0 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 1637122.3 B/s | ETA: 0.0s
+OVERALL files=14 saved=1512296B received=1511480B elapsed=1.6s speed=917215.8B/s active=0 pending=0 errors=0 skipped=0 phase=Completed
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\new_downloads\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 14
+Saved bytes: 1512296
+Received bytes: 1511480
+Failed objects/rewrites: 0
+Skipped objects: 0
+Elapsed seconds: 1.648
+
+
+PASS: actual depth 0 has 3 files.
+PASS: actual depth 1 has 2 files.
+PASS: actual depth 2 has 9 files.
+PASS: all 13 rewritten local references resolve, including links between depth folders.

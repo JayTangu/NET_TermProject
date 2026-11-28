@@ -1,0 +1,1221 @@
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo
+[Pending] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=0.0s speed=0.0B/s active=0 pending=1 errors=0 skipped=0 phase=Downloading
+[Pending] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: f_index~f6beb155d290e60e5.htm | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 2388.9 B/s | ETA: 0.0s
+OVERALL files=1 saved=649B received=649B elapsed=0.3s speed=2148.9B/s active=2 pending=2 errors=0 skipped=0 phase=Downloading
+[Completed] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: f_animals~f5a4b25ea3cce87dc.htm | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 6333.0 B/s | ETA: 0.0s
+[Pending] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: f_docs~fde904a6c2cef8eae.htm | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 4452.2 B/s | ETA: 0.0s
+[Connecting] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: f_images~f688cb1124ba9a71f.htm | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 6735.5 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: f_doc_icon~fad3320fd5893a3e8.png | HTTP: 200 | Type: image/png
+  Bytes: 31000/31000 | Progress: 100.0% | Speed: 354013.0 B/s | ETA: 0.0s
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: f_image_icon~f1d220ee8da26ef99.png | HTTP: 200 | Type: image/png
+  Bytes: 85162/85162 | Progress: 100.0% | Speed: 891381.9 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 8625.3 B/s | ETA: 0.0s
+[Pending] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Downloading] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 0/459 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=6 saved=118250B received=118975B elapsed=0.6s speed=193769.4B/s active=4 pending=4 errors=0 skipped=0 phase=Downloading
+[Pending] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: f_docx~fbc453c6dbe106787.htm | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 3062.0 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 236272/751920 | Progress: 31.4% | Speed: 1347254.9 B/s | ETA: 0.4s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 1274684.0 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 280072/431127 | Progress: 65.0% | Speed: 1814900.5 B/s | ETA: 0.1s
+[Pending] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 7416.6 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: f_pdf~fd58b3b833a33a34b.htm | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 4992.4 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 2889.0 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: f_pptx~f63f04e93e5a9d375.htm | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 4777.1 B/s | ETA: 0.0s
+OVERALL files=11 saved=121079B received=844777B elapsed=0.9s speed=911375.6B/s active=3 pending=15 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/
+  File: f_index~fa3455c557741f060.html | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 5424.0 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: f_adults~f4705e3f7290f8c4c.htm | HTTP: 200 | Type: text/html
+  Bytes: 0/477 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: f_cats~ff1bd56c2c56e3c50.htm | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 7674.5 B/s | ETA: 0.0s
+[Connecting] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: f_dogs~f8ee398681c07ae7a.htm | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 3236.4 B/s | ETA: 0.0s
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 3183634.4 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 1251181.9 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 2338392.0 B/s | ETA: 0.0s
+[Connecting] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: f_rabbits~f1217cbcad5c7929c.htm | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 4327.9 B/s | ETA: 0.0s
+OVERALL files=18 saved=1514343B received=1514343B elapsed=1.2s speed=1223545.4B/s active=4 pending=16 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: f_adults~f4705e3f7290f8c4c.htm | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 3603.1 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: f_word1~fb64a12123c7cdb4a.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12063/12063 | Progress: 100.0% | Speed: 81580.6 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: f_word2~f15bdf57a1caee241.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12055/12055 | Progress: 100.0% | Speed: 76013.9 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: f_word3~f08a9ba1bcbd6dab4.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12087/12087 | Progress: 100.0% | Speed: 56930.8 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: f_pdf1~f685e67af7d5ae4ce.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 0/319086 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: f_pptx1~f3a7aacf22986a1b2.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33592/33592 | Progress: 100.0% | Speed: 172605.5 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: f_pptx2~f72a3607983b59a35.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 24511/33669 | Progress: 72.8% | Speed: 119819.5 B/s | ETA: 0.1s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: f_pptx3~f1ab1bf33a84bb2c0.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 14291/33674 | Progress: 42.4% | Speed: 86454.4 B/s | ETA: 0.2s
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: f_kids~f7dbc4f033a34ad20.htm | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 4826.7 B/s | ETA: 0.0s
+OVERALL files=24 saved=1585326B received=1624128B elapsed=1.6s speed=1047303.5B/s active=4 pending=13 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: f_pdf1~f685e67af7d5ae4ce.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 319086/319086 | Progress: 100.0% | Speed: 1575188.0 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: f_pdf2~f833b78c8e976bef7.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 286150/286150 | Progress: 100.0% | Speed: 1393498.3 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: f_pdf3~f0cde9fd5f1986b20.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 154939/154939 | Progress: 100.0% | Speed: 875571.3 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: f_pptx2~f72a3607983b59a35.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33669/33669 | Progress: 100.0% | Speed: 154259.6 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: f_pptx3~f1ab1bf33a84bb2c0.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33674/33674 | Progress: 100.0% | Speed: 162465.0 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 14352/391516 | Progress: 3.7% | Speed: 135297.1 B/s | ETA: 2.8s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 0/219952 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 1212/273997 | Progress: 0.4% | Speed: 14936.9 B/s | ETA: 18.3s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 1212/187396 | Progress: 0.6% | Speed: 13489.7 B/s | ETA: 13.8s
+OVERALL files=29 saved=2412844B received=2429620B elapsed=1.9s speed=1302915.1B/s active=4 pending=8 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 1642866.0 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 1327622.5 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 1551972.4 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 1573189.6 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 1753671.4 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 132612/253636 | Progress: 52.3% | Speed: 1201510.2 B/s | ETA: 0.1s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 1523049.4 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 1645049.0 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 1906895.6 B/s | ETA: 0.0s
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=37 saved=4506256B received=4638868B elapsed=2.2s speed=2134351.0B/s active=4 pending=0 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 1913227.5 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 1515119.2 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 1805393.3 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 2496464.3 B/s | ETA: 0.0s
+OVERALL files=41 saved=5648611B received=5648167B elapsed=2.5s speed=2268960.1B/s active=0 pending=0 errors=0 skipped=0 phase=Rewriting links
+OVERALL files=41 saved=5649581B received=5648167B elapsed=2.8s speed=2015600.0B/s active=0 pending=0 errors=0 skipped=0 phase=Rewriting links
+OVERALL files=41 saved=5650151B received=5648167B elapsed=3.1s speed=1831491.0B/s active=0 pending=0 errors=0 skipped=0 phase=Completed
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 41
+Saved bytes: 5650151
+Received bytes: 5648167
+Failed objects/rewrites: 0
+Skipped objects: 0
+Elapsed seconds: 3.084
+This run seconds: 3.084
+PASS: 41 objects; every file matches the previously verified single-worker depth-3 download.
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_jpg_demo
+[Pending] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=0.0s speed=0.0B/s active=0 pending=1 errors=0 skipped=0 phase=Downloading
+[Connecting] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 7600.9 B/s | ETA: N/A | excluded by file type
+[Connecting] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 6177.5 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/31000 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/85162 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 9399.7 B/s | ETA: N/A | excluded by file type
+[Pending] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=1584B elapsed=0.3s speed=5238.6B/s active=4 pending=2 errors=0 skipped=5 phase=Downloading
+[Pending] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 4725.3 B/s | ETA: N/A | excluded by file type
+[Pending] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 8313.4 B/s | ETA: N/A | excluded by file type
+[Pending] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 344312/751920 | Progress: 45.8% | Speed: 2549683.0 B/s | ETA: 0.2s
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 2023216.5 B/s | ETA: 0.0s
+[Downloading] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 134072/431127 | Progress: 31.1% | Speed: 1157764.3 B/s | ETA: 0.3s
+[Pending] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 7804.6 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 4849.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 4294.3 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 3991.1 B/s | ETA: N/A | excluded by file type
+[Pending] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=1 saved=207354B received=690655B elapsed=0.6s speed=1114303.9B/s active=2 pending=15 errors=0 skipped=11 phase=Downloading
+[Skipped] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 9359.1 B/s | ETA: N/A | excluded by file type
+[Connecting] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12063 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12055 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12087 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/319086 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/286150 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Connecting] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 3526663.9 B/s | ETA: 0.0s
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 2506276.9 B/s | ETA: 0.0s
+[Connecting] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=3 saved=1390401B received=1395967B elapsed=0.9s speed=1499582.6B/s active=4 pending=5 errors=0 skipped=17 phase=Downloading
+[Skipped] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 7317.9 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 10188.3 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/154939 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33592 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33669 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33674 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 6463.3 B/s | ETA: N/A | excluded by file type
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+[Skipped] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 7733.2 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 6842.9 B/s | ETA: N/A | excluded by file type
+OVERALL files=3 saved=1390401B received=1399367B elapsed=1.2s speed=1125885.1B/s active=4 pending=8 errors=0 skipped=26 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 1468005.4 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 1076735.6 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 1267507.1 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 1663236.9 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 1922364.1 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 1713212.7 B/s | ETA: 0.0s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 108116/187396 | Progress: 57.7% | Speed: 768893.8 B/s | ETA: 0.1s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 17596/288029 | Progress: 6.1% | Speed: 194172.0 B/s | ETA: 1.4s
+[Downloading] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: N/A | HTTP: 200 | Type: image/jpeg
+  Bytes: 0/219514 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A
+[Connecting] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=9 saved=3042510B received=3177188B elapsed=1.6s speed=2044640.8B/s active=4 pending=2 errors=0 skipped=26 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 1185394.2 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 1491206.1 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 2092018.1 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 1941899.4 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 1940975.4 B/s | ETA: 0.0s
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 3293328.5 B/s | ETA: 0.0s
+OVERALL files=15 saved=4625724B received=4634690B elapsed=1.8s speed=2644789.4B/s active=0 pending=0 errors=0 skipped=26 phase=Completed
+Entry object excluded by filters.
+HTTP: 200
+Completed files: 15
+Saved bytes: 4625724
+Received bytes: 4634690
+Failed objects/rewrites: 0
+Skipped objects: 26
+Elapsed seconds: 1.752
+This run seconds: 1.753
+Skipped: http://hsccl.mooo.com/index.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/image_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/doc_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pdf.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/animals.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pptx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/portraits.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/landscapes.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word2.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/ (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word1.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word3.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf1.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf2.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf3.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/cats.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/dogs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/rabbits.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx1.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/adults.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx3.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx2.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/kids.htm (excluded by file type)
+NOTE: server labels depth_2\h_hsccl.mooo.com\d_images\d_landscapes\f_landscape1~fe5f2ff5d90d957ef.jpg as image/jpeg, but its bytes are PNG; filtering follows Content-Type.
+PASS: JPG AND >100KB selected exactly 15 matching images.
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo
+[Pending] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=3.1s speed=0.0B/s active=0 pending=1 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/
+  File: f_index~fa3455c557741f060.html | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: f_adults~f4705e3f7290f8c4c.htm | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: f_animals~f5a4b25ea3cce87dc.htm | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: f_cats~ff1bd56c2c56e3c50.htm | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: f_docs~fde904a6c2cef8eae.htm | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: f_word1~fb64a12123c7cdb4a.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12063/12063 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: f_word2~f15bdf57a1caee241.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12055/12055 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: f_word3~f08a9ba1bcbd6dab4.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12087/12087 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: f_pdf1~f685e67af7d5ae4ce.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 319086/319086 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: f_pdf2~f833b78c8e976bef7.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 286150/286150 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: f_pdf3~f0cde9fd5f1986b20.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 154939/154939 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: f_pptx1~f3a7aacf22986a1b2.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33592/33592 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: f_pptx2~f72a3607983b59a35.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33669/33669 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: f_pptx3~f1ab1bf33a84bb2c0.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33674/33674 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: f_docx~fbc453c6dbe106787.htm | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: f_dogs~f8ee398681c07ae7a.htm | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: f_images~f688cb1124ba9a71f.htm | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: f_doc_icon~fad3320fd5893a3e8.png | HTTP: 200 | Type: image/png
+  Bytes: 31000/31000 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: f_image_icon~f1d220ee8da26ef99.png | HTTP: 200 | Type: image/png
+  Bytes: 85162/85162 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: f_index~f6beb155d290e60e5.htm | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: f_kids~f7dbc4f033a34ad20.htm | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: f_pdf~fd58b3b833a33a34b.htm | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: f_pptx~f63f04e93e5a9d375.htm | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: f_rabbits~f1217cbcad5c7929c.htm | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+OVERALL files=41 saved=5650151B received=0B elapsed=3.2s speed=0.0B/s active=0 pending=0 errors=0 skipped=0 phase=Completed
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 41
+Saved bytes: 5650151
+Received bytes: 0
+Failed objects/rewrites: 0
+Skipped objects: 0
+Elapsed seconds: 3.161
+This run seconds: 0.092
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_jpg_demo
+[Skipped] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12063 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12055 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12087 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/319086 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/286150 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/154939 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33592 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33669 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33674 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=1.7s speed=0.0B/s active=0 pending=1 errors=0 skipped=17 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/31000 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/85162 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Skipped] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+OVERALL files=15 saved=4625724B received=0B elapsed=1.8s speed=0.0B/s active=0 pending=0 errors=0 skipped=26 phase=Completed
+Entry object excluded by filters.
+HTTP: 200
+Completed files: 15
+Saved bytes: 4625724
+Received bytes: 0
+Failed objects/rewrites: 0
+Skipped objects: 26
+Elapsed seconds: 1.794
+This run seconds: 0.052
+Skipped: http://hsccl.mooo.com/ (excluded by file type)
+Skipped: http://hsccl.mooo.com/adults.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/animals.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/cats.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word1.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word2.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word3.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf1.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf2.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf3.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx1.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx2.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx3.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/dogs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/doc_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/image_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/index.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/kids.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/landscapes.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pdf.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/portraits.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pptx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/rabbits.htm (excluded by file type)
+PASS: complete resume receives zero bytes for both tasks.
+
+Final executable resume verification (restricted network environment):
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo
+[Pending] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=3.2s speed=0.0B/s active=0 pending=1 errors=0 skipped=0 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/
+  File: f_index~fa3455c557741f060.html | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: f_adults~f4705e3f7290f8c4c.htm | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: f_animals~f5a4b25ea3cce87dc.htm | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: f_cats~ff1bd56c2c56e3c50.htm | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: f_docs~fde904a6c2cef8eae.htm | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: f_word1~fb64a12123c7cdb4a.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12063/12063 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: f_word2~f15bdf57a1caee241.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12055/12055 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: f_word3~f08a9ba1bcbd6dab4.docx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 12087/12087 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: f_pdf1~f685e67af7d5ae4ce.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 319086/319086 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: f_pdf2~f833b78c8e976bef7.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 286150/286150 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: f_pdf3~f0cde9fd5f1986b20.pdf | HTTP: 200 | Type: application/pdf
+  Bytes: 154939/154939 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: f_pptx1~f3a7aacf22986a1b2.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33592/33592 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: f_pptx2~f72a3607983b59a35.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33669/33669 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: f_pptx3~f1ab1bf33a84bb2c0.pptx | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 33674/33674 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: f_docx~fbc453c6dbe106787.htm | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: f_dogs~f8ee398681c07ae7a.htm | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: f_images~f688cb1124ba9a71f.htm | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: f_doc_icon~fad3320fd5893a3e8.png | HTTP: 200 | Type: image/png
+  Bytes: 31000/31000 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: f_image_icon~f1d220ee8da26ef99.png | HTTP: 200 | Type: image/png
+  Bytes: 85162/85162 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: f_index~f6beb155d290e60e5.htm | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: f_kids~f7dbc4f033a34ad20.htm | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: f_landscapes~f376ccd63ba30d637.htm | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: f_pdf~fd58b3b833a33a34b.htm | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: f_portraits~f75a7593b35daaec1.htm | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: f_pptx~f63f04e93e5a9d375.htm | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: f_rabbits~f1217cbcad5c7929c.htm | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+OVERALL files=41 saved=5650151B received=0B elapsed=3.3s speed=0.0B/s active=0 pending=0 errors=0 skipped=0 phase=Completed
+Saved: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_demo\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm
+HTTP: 200
+Completed files: 41
+Saved bytes: 5650151
+Received bytes: 0
+Failed objects/rewrites: 0
+Skipped objects: 0
+Elapsed seconds: 3.278
+This run seconds: 0.122
+Output directory: C:\Users\qwert\Desktop\學校\長庚大三\計算機網路\termProject\phase6_jpg_demo
+[Skipped] depth=3 URL: http://hsccl.mooo.com/
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/adults.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 477/477 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/animals.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 504/504 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/cats.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 783/783 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=1 URL: http://hsccl.mooo.com/docs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 425/425 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word1.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12063 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word2.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12055 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/docx/word3.docx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+  Bytes: 0/12087 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf1.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/319086 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf2.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/286150 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pdf/pdf3.pdf
+  File: N/A | HTTP: 200 | Type: application/pdf
+  Bytes: 0/154939 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx1.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33592 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx2.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33669 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/docs/pptx/pptx3.pptx
+  File: N/A | HTTP: 200 | Type: application/vnd.openxmlformats-officedocument.presentationml.presentation
+  Bytes: 0/33674 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/docx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 545/545 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/dogs.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 699/699 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=1 URL: http://hsccl.mooo.com/images.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 510/510 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Pending] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: N/A | HTTP: N/A | Type: N/A
+  Bytes: 0/N/A | Progress: N/A | Speed: 0.0 B/s | ETA: N/A
+OVERALL files=0 saved=0B received=0B elapsed=1.8s speed=0.0B/s active=0 pending=1 errors=0 skipped=17 phase=Downloading
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat1.jpg
+  File: f_cat1~fc22aaf4153ae4e67.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 391516/391516 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat2.jpg
+  File: f_cat2~fde2f88425dc3f97e.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219952/219952 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/cats/cat3.jpg
+  File: f_cat3~f2f7a4f3bfab5a32d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273997/273997 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog1.jpg
+  File: f_dog1~fb0ae9e2cb9304457.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 239074/239074 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog2.jpg
+  File: f_dog2~f21cfb945c62743ee.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 273934/273934 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/dogs/dog3.jpg
+  File: f_dog3~f47668253b687fa5d.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 253636/253636 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit1.jpg
+  File: f_rabbit1~f29b35f7f4c3a87cf.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 187396/187396 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit2.jpg
+  File: f_rabbit2~f84cb1a97bb780e46.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 288029/288029 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/animals/rabbits/rabbit3.jpg
+  File: f_rabbit3~f9a68ff79f6250595.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 219514/219514 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/doc_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/31000 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=0 URL: http://hsccl.mooo.com/images/image_icon.png
+  File: N/A | HTTP: 200 | Type: image/png
+  Bytes: 0/85162 | Progress: 0.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape1.jpg
+  File: f_landscape1~fe5f2ff5d90d957ef.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 751920/751920 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape2.jpg
+  File: f_landscape2~f410aba760016de66.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 207354/207354 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=2 URL: http://hsccl.mooo.com/images/landscapes/landscape3.jpg
+  File: f_landscape3~f53ffa38355a3d135.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 431127/431127 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid1.jpg
+  File: f_kid1~f0cabf20b5d4cccba.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 254697/254697 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid2.jpg
+  File: f_kid2~f9000990b3e591b23.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 267651/267651 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Completed] depth=3 URL: http://hsccl.mooo.com/images/portraits/kids/kid3.jpg
+  File: f_kid3~f9bf55210b3609bf4.jpg | HTTP: 200 | Type: image/jpeg
+  Bytes: 365927/365927 | Progress: 100.0% | Speed: 0.0 B/s | ETA: 0.0s | Restored (no HTTP request)
+[Skipped] depth=0 URL: http://hsccl.mooo.com/index.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 649/649 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/kids.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 709/709 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/landscapes.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 725/725 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pdf.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 531/531 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/portraits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 459/459 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=2 URL: http://hsccl.mooo.com/pptx.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 569/569 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+[Skipped] depth=3 URL: http://hsccl.mooo.com/rabbits.htm
+  File: N/A | HTTP: 200 | Type: text/html
+  Bytes: 732/732 | Progress: 100.0% | Speed: 0.0 B/s | ETA: N/A | excluded by file type
+OVERALL files=15 saved=4625724B received=0B elapsed=1.8s speed=0.0B/s active=0 pending=0 errors=0 skipped=26 phase=Completed
+Entry object excluded by filters.
+HTTP: 200
+Completed files: 15
+Saved bytes: 4625724
+Received bytes: 0
+Failed objects/rewrites: 0
+Skipped objects: 26
+Elapsed seconds: 1.839
+This run seconds: 0.057
+Skipped: http://hsccl.mooo.com/ (excluded by file type)
+Skipped: http://hsccl.mooo.com/adults.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/animals.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/cats.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word1.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word2.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/docx/word3.docx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf1.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf2.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pdf/pdf3.pdf (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx1.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx2.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docs/pptx/pptx3.pptx (excluded by file type)
+Skipped: http://hsccl.mooo.com/docx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/dogs.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/doc_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/images/image_icon.png (excluded by file type)
+Skipped: http://hsccl.mooo.com/index.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/kids.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/landscapes.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pdf.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/portraits.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/pptx.htm (excluded by file type)
+Skipped: http://hsccl.mooo.com/rabbits.htm (excluded by file type)
+PASS: final executable resumes both teacher-site tasks without network access.

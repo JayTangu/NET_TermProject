@@ -1,0 +1,7 @@
+Actual-depth offline browser acceptance - 2026-11-27 Asia/Taipei
+DNS blocked with MAP * ~NOTFOUND; file:// pages only.
+PASS: loaded output\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm through rewritten a[href].
+PASS: loaded output\depth_1\h_hsccl.mooo.com\f_images~f688cb1124ba9a71f.htm through rewritten a[href].
+PASS: loaded output\depth_2\h_hsccl.mooo.com\f_landscapes~f376ccd63ba30d637.htm through rewritten a[href].
+Screenshot: tests/offline-actual-depth.png (generated for visual review).
+Visual review completed: all three landscape photos display correctly after cross-depth navigation.
