@@ -312,8 +312,10 @@ ResponseMeta downloadHTTP(const Url& initial, const std::atomic<bool>& stop,
         checkCancelled(stop);
         if (!allowExternal && current.host != originHost)
             throw std::runtime_error("External-host request blocked: " + current.host);
-        if (!visited.insert(current.str()).second) throw std::runtime_error("HTTP redirect cycle.");
-        if (beforeRequest) beforeRequest(current);
+        if (!visited.insert(current.str()).second) 
+            throw std::runtime_error("HTTP redirect cycle.");
+        if (beforeRequest) 
+            beforeRequest(current);
         Socket socket;
         connectServer(socket, current, stop);
         sendRequest(socket.value, current, stop);
@@ -339,13 +341,19 @@ ResponseMeta downloadHTTP(const Url& initial, const std::atomic<bool>& stop,
         meta.statusCode = header.status;
         meta.contentLength = header.status == 204 ? std::optional<std::uint64_t>(0) : header.length;
         auto type = header.fields.find("content-type");
-        if (type != header.fields.end()) meta.contentType = type->second;
+        if (type != header.fields.end())   
+            meta.contentType = type->second;
         meta.finalUrl = current.str();
         onHeader(meta);
-        if (header.status == 204) return meta;
-        if (header.chunked) readChunked(reader, onBody);
-        else if (header.length) reader.exact(*header.length, onBody);
-        else reader.toClose(onBody);
+        if (header.status == 204) 
+            return meta;
+        if (header.chunked) 
+            readChunked(reader, onBody);
+        else if (header.length) 
+            reader.exact(*header.length, onBody);
+        else 
+            reader.toClose(onBody);
+
         checkCancelled(stop);
         return meta;
     }

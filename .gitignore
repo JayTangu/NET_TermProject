@@ -1,6 +1,9 @@
 # 開發測試產生的 Python cache 與下載結果不納入原始碼版本。
 tests/__pycache__/
-output/
+# 根目錄下以 output 或 test_ 開頭的資料夾用來保存下載結果。
+# 例如 output、output_cern、test_cern、test_books；不影響 tests 原始測試目錄。
+/output*/
+/test_*/
 new_downloads/
 depth3_demo/
 phase6_demo/
