@@ -2,6 +2,8 @@
 
 依 `project_115.pdf` 與 `PROJECT_REQUIREMENTS.md` 實作，衝突時以 PDF 為準。產品功能限於題目要求及使用者指定的深度資料夾整理。目前完成並測試 **第 1–6 階段**，包含三項進階功能；第 7 階段的最終整理、報告及繳交作業仍未完成。
 
+要理解原始碼，請先看 [程式導讀 CODE_WALKTHROUGH.md](CODE_WALKTHROUGH.md)：包含模組角色、閱讀順序、完整下載追蹤、逐檔函式與 API 索引，以及停止／恢復與多工說明。
+
 ## 使用方式
 
 專案已有實際編譯的 `downloader.exe`，在專案目錄開啟 PowerShell 即可執行：
