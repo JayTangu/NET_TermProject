@@ -14,4 +14,5 @@ struct DownloadResult {
     std::vector<std::string> errors, skipped;
 };
 
+// 重建既有結果、派發工作、等待全部探索完成、整理深度、離線改寫，最後彙整結果。
 DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Progress& progress, TaskSession& session);

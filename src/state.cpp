@@ -6,20 +6,24 @@
 
 namespace fs = std::filesystem;
 namespace {
+// 將檔案大小、指紋、volume 與 index 寫入文字串流。
 void writeStamp(std::ostream& out, const FileStamp& value) {
     out << value.size << ' ' << value.hash << ' ' << value.volume << ' ' << value.indexHigh << ' ' << value.indexLow;
 }
+// 反向解析 FileStamp，缺欄位或格式不對就報錯。
 FileStamp readStamp(std::istream& in) {
     FileStamp value;
     if (!(in >> value.size >> value.hash >> value.volume >> value.indexHigh >> value.indexLow))
         throw StateError("Invalid file stamp in state.");
     return value;
 }
+// 保存是否有檔案紀錄；有則寫入相對路徑與 stamp。這是自訂小寫函式，和 Win32 的 WriteFile 不同。
 void writeFile(std::ostream& out, const std::optional<SavedFile>& value) {
     out << static_cast<bool>(value);
     if (value) { out << ' ' << std::quoted(value->path.generic_u8string()) << ' '; writeStamp(out, value->stamp); }
     out << '\n';
 }
+// 反向解析可選的 SavedFile；不是直接開磁碟檔案。
 std::optional<SavedFile> readFile(std::istream& in) {
     int present;
     if (!(in >> present) || (present != 0 && present != 1)) throw StateError("Invalid file record in state.");
@@ -29,6 +33,7 @@ std::optional<SavedFile> readFile(std::istream& in) {
     return SavedFile{fs::u8path(path), readStamp(in)};
 }
 
+// 將完整任務轉成版本 2 的文字，包含設定、tasks、原稿、寫入中紀錄與 END。
 std::string serialize(const SavedState& state) {
     std::ostringstream out;
     out << "WEBSITE_DOWNLOADER_STATE 2\n" << std::quoted(state.url) << ' ' << state.maxDepth << ' '
@@ -60,6 +65,7 @@ std::string serialize(const SavedState& state) {
     return out.str();
 }
 
+// 解析版本 1／2，檢查數量、狀態、深度、設定範圍與結尾；版本 1 預設單 worker、無篩選。
 SavedState deserialize(const std::string& text) {
     std::istringstream in(text);
     std::string magic; int version = 0, external = 0, restarting = 0;
@@ -129,13 +135,16 @@ SavedState deserialize(const std::string& text) {
 }
 } // namespace
 
+// 將實際檔案轉為相對根目錄的 SavedFile，不自行寫 state。
 SavedFile TaskSession::record(const fs::path& path, const FileStamp& stamp) const {
     return {fs::absolute(path).lexically_normal().lexically_relative(files.root()), stamp};
 }
 
+// 驗證根 URL、alias 關係、最小／存放深度對應的預期路徑、正式檔與 pending write 是否一致。
 void TaskSession::validatePaths(const Config& config) const {
     if (parseURL(state.url).str() != state.url || !state.tasks.count(state.url))
         throw StateError("Invalid origin URL or missing root task in state.");
+    // 從 URL、深度及檔案角色重算合法路徑，避免直接信任狀態檔提供的保存位置。
     auto expected = [&](const SavedTask& task, int depth, StoredFile role) {
         return storedPath(downloadDirectory(config, depth), parseURL(task.response.finalUrl), task.response.contentType, role)
             .lexically_relative(files.root());
@@ -182,6 +191,7 @@ void TaskSession::validatePaths(const Config& config) const {
     }
 }
 
+// 處理 rename 已發生但 state 還沒更新的情況，驗證並清理登記的 .part，恢復搬移位置。
 void TaskSession::recoverWrites() {
     for (auto& entry : state.tasks) {
         auto& task = entry.second;
@@ -210,6 +220,7 @@ void TaskSession::recoverWrites() {
     }
 }
 
+// 先驗證所有管理檔，再呼叫 beforeDelete 保存意圖，最後只刪除本任務記錄的產物。
 void TaskSession::clearDownloads(const std::function<void()>& beforeDelete) {
     // 先完整驗證，再開始刪除；未知檔、被替換的檔案與 reparse point 不會被刪除。
     for (const auto& entry : state.tasks) {
@@ -225,6 +236,7 @@ void TaskSession::clearDownloads(const std::function<void()>& beforeDelete) {
             files.remove((*record)->path, (*record)->stamp);
 }
 
+// 取得輸出鎖，讀舊任務、確認 URL／參數、處理 Resume／Restart 或建立新入口工作，最後存檔。未指定模式時可呼叫 ask callback。
 TaskSession::TaskSession(Config& config, const std::function<RunMode()>& ask) : files(config.outputDir) {
     try {
         if (files.exists()) {
@@ -259,6 +271,7 @@ TaskSession::TaskSession(Config& config, const std::function<RunMode()>& ask) : 
                 }
                 resumed = true;
             } else if (config.mode == RunMode::Restart) {
+                // 清理前的 callback：先保存 Restart 意圖，讓中途終止後可接續同一次清理。
                 clearDownloads([&] {
                     state.restarting = true;
                     save(state.elapsed, state.totalReceived);
@@ -280,6 +293,7 @@ TaskSession::TaskSession(Config& config, const std::function<RunMode()>& ask) : 
     catch (const std::exception& error) { throw StateError(error.what()); }
 }
 
+// 更新根目錄 metadata、累積時間與接收量，serialize 後交給 StateFile::write；失敗轉成 StateError。
 void TaskSession::save(double elapsed, std::uint64_t totalReceived) {
     state.outputDirectory = files.root().generic_u8string();
     state.elapsed = elapsed; state.totalReceived = totalReceived;

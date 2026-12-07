@@ -10,6 +10,7 @@
 #include <set>
 
 namespace {
+// 讀一行輸入。真正 console 用 UTF-16 ReadConsoleW；pipe／測試輸入用 UTF-8 getline，再轉為寬字串。去掉行尾 CR/LF。
 std::wstring readLine() {
     HANDLE input = GetStdHandle(STD_INPUT_HANDLE);
     DWORD mode = 0;
@@ -44,6 +45,7 @@ std::wstring readLine() {
     return result;
 }
 
+// 將 Windows 寬字串轉成程式使用的 UTF-8 字串。
 std::string utf8(const std::wstring& value) {
     if (value.empty()) return {};
     int count = WideCharToMultiByte(CP_UTF8, WC_ERR_INVALID_CHARS, value.data(),
@@ -55,6 +57,7 @@ std::string utf8(const std::wstring& value) {
     return result;
 }
 
+// 逐字解析非負整數，檢查 int 溢位。同時供深度與 worker 數字解析使用；worker 是否大於 0 由外層再檢查。
 int parseDepth(const std::string& text) {
     int depth = 0;
     if (text.empty()) throw std::runtime_error("Depth must be a non-negative integer.");
@@ -66,6 +69,7 @@ int parseDepth(const std::string& text) {
     return depth;
 }
 
+// 不分大小寫解析 yes／no，其餘輸入報錯。
 bool parseExternal(std::string text) {
     std::transform(text.begin(), text.end(), text.begin(),
                    [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
@@ -75,6 +79,7 @@ bool parseExternal(std::string text) {
 }
 } // namespace
 
+// 顯示支援選項、預設值、深度與篩選規則。
 void showUsage() {
     std::cout << "Website Downloader - stage 6\n"
               << "Usage: downloader.exe <http://URL> <output-directory> [--depth N] [--external yes|no]\n"
@@ -88,6 +93,7 @@ void showUsage() {
               << "HTML/CSS are still read to discover resources when excluded from saved files.\n";
 }
 
+// 詢問 resume 或 restart；無效回答不會自動選擇刪除。
 RunMode askSavedTaskAction() {
     std::cout << "Saved task found. Enter resume or restart: " << std::flush;
     auto answer = utf8(readLine());
@@ -96,6 +102,7 @@ RunMode askSavedTaskAction() {
     throw std::runtime_error("Choose resume or restart explicitly; no files were deleted.");
 }
 
+// 無參數進互動模式，否則讀命令列；檢查未知、重複、缺少值、互斥模式與大小範圍，正規化 URL，回傳 Config。
 Config parseArguments(int argc, wchar_t* argv[]) {
     Config config;
     if (argc == 1) {

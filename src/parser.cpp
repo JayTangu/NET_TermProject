@@ -7,12 +7,14 @@
 #include <vector>
 
 namespace {
+// 轉小寫，供 scheme、host、tag 等比對。
 std::string lower(std::string value) {
     std::transform(value.begin(), value.end(), value.begin(),
                    [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
     return value;
 }
 
+// 檢查 URL 為允許的 ASCII 字元、拒絕空白／反斜線／控制字元，並驗證 %HH。
 void validateCharacters(const std::string& value) {
     for (std::size_t i = 0; i < value.size(); ++i) {
         unsigned char c = static_cast<unsigned char>(value[i]);
@@ -51,15 +53,19 @@ std::string normalizePath(std::string input) {
 }
 } // namespace
 
+// 回傳 host 與必要的 port；IPv6 host 加回方括號。
 std::string Url::authority() const {
     std::string result = ipv6 ? "[" + host + "]" : host;
     if (port != (scheme == "https" ? 443 : 80)) result += ":" + std::to_string(port);
     return result;
 }
+// 回傳 path + query，供 GET request target 使用。
 std::string Url::target() const { return path + query; }
+// 將欄位組成正規化完整 URL，供 map／去重使用。
 std::string Url::str() const { return scheme + "://" + authority() + target(); }
 
 namespace {
+// 拆解 scheme、host、port、path 與 query，驗證格式、正規化路徑並移除 fragment。
 // HTTPS 僅供離線文件的未下載連結解析，HTTP client 入口仍拒絕 HTTPS。
 Url parseNetworkURL(const std::string& input, bool allowHttps) {
     validateCharacters(input);
@@ -121,8 +127,10 @@ Url parseNetworkURL(const std::string& input, bool allowHttps) {
 }
 } // namespace
 
+// 對下載入口使用的 HTTP URL parser；不容許 HTTPS 下載。
 Url parseURL(const std::string& input) { return parseNetworkURL(input, false); }
 
+// 解析 HTTP redirect 等相對 URL，處理 /、../、query、//host 等情況。
 Url resolveURL(const Url& base, const std::string& reference) {
     validateCharacters(reference);
     auto ref = reference.substr(0, reference.find('#'));
@@ -140,8 +148,10 @@ Url resolveURL(const Url& base, const std::string& reference) {
 }
 
 namespace {
+// 判斷 HTML／CSS 使用的空白字元。
 bool space(unsigned char c) { return c == ' ' || c == '\t' || c == '\n' || c == '\r' || c == '\f'; }
 
+// 移除前後空白。
 std::string trimSpace(const std::string& text) {
     std::size_t first = 0, end = text.size();
     while (first < end && space(static_cast<unsigned char>(text[first]))) ++first;
@@ -149,6 +159,7 @@ std::string trimSpace(const std::string& text) {
     return text.substr(first, end - first);
 }
 
+// 將 Unicode code point 編成 UTF-8；非法值轉為替代字元。
 void appendUtf8(std::string& output, unsigned code) {
     if (code == 0 || code > 0x10ffff || (code >= 0xd800 && code <= 0xdfff)) code = 0xfffd;
     if (code < 0x80) output += static_cast<char>(code);
@@ -167,6 +178,7 @@ void appendUtf8(std::string& output, unsigned code) {
     }
 }
 
+// 解碼常見 HTML named entity 與十進位／十六進位 numeric entity，例如 &amp;、&#65;。
 std::string decodeEntities(const std::string& text) {
     static const std::map<std::string, std::string> named = {
         {"amp", "&"}, {"quot", "\""}, {"apos", "'"}, {"lt", "<"}, {"gt", ">"}, {"nbsp", "\xc2\xa0"}
@@ -229,6 +241,7 @@ std::string absoluteReference(const std::string& base, const std::string& value)
     } catch (const std::runtime_error&) { return {}; }
 }
 
+// 跳過 CSS 空白與 /* ... */ 註解。
 void cssWhitespace(const std::string& text, std::size_t& position) {
     while (position < text.size()) {
         if (space(static_cast<unsigned char>(text[position]))) ++position;
@@ -261,6 +274,7 @@ void cssEscape(const std::string& text, std::size_t& position, std::string& outp
     } else output += text[position++];
 }
 
+// 讀取有引號 CSS 字串，保存來源位置與解碼後內容，拒絕未結束字串。
 bool cssString(const std::string& text, std::size_t& position, LinkReference& link) {
     link.quote = text[position++];
     link.begin = position;
@@ -278,9 +292,11 @@ bool cssString(const std::string& text, std::size_t& position, LinkReference& li
     return true;
 }
 
+// 掃描 CSS url(...) 與 @import，產生資源引用；避開一般字串／註解中的假 URL。
 std::vector<LinkReference> cssLinks(const std::string& text, const std::string& base) {
     std::vector<LinkReference> links;
     std::size_t position = 0;
+    // 將 CSS 引用解析為絕對 URL，標記為資源並加入結果；忽略空白或不支援的引用。
     auto add = [&](LinkReference link) {
         if (trimSpace(link.url).empty()) return;
         link.url = absoluteReference(base, link.url);
@@ -351,6 +367,7 @@ struct Tag {
     SourceRange rawContent;
 };
 
+// 逐字掃描標籤與屬性，處理引號、註解與 script／style 等 raw content，記住來源位置。
 std::vector<Tag> htmlTags(const std::string& text) {
     std::vector<Tag> tags;
     std::string folded = lower(text);
@@ -425,11 +442,13 @@ std::vector<Tag> htmlTags(const std::string& text) {
     return tags;
 }
 
+// 查詢某個標籤的指定屬性，找不到回傳 nullptr。
 const Attribute* attributeNamed(const Tag& tag, const std::string& name) {
     for (const auto& attribute : tag.attributes) if (attribute.name == name) return &attribute;
     return nullptr;
 }
 
+// 判斷 link 的 rel 清單是否包含 stylesheet／icon 等值。
 bool relContains(const Tag& tag, const std::string& token) {
     auto rel = attributeNamed(tag, "rel");
     if (!rel) return false;
@@ -438,6 +457,7 @@ bool relContains(const Tag& tag, const std::string& token) {
     return value.find(" " + token + " ") != std::string::npos;
 }
 
+// 解析 srcset 的候選 URL，保留其位置，略過 data URL。
 std::vector<LinkReference> srcsetLinks(const std::string& text, const std::string& base) {
     std::vector<LinkReference> links;
     std::size_t position = 0;
@@ -463,6 +483,7 @@ std::vector<LinkReference> srcsetLinks(const std::string& text, const std::strin
 }
 } // namespace
 
+// 優先依 MIME 判斷 HTML／CSS；只有缺少 MIME 或 application/octet-stream 時才用副檔名輔助，其餘視為 Binary。
 DocumentKind documentKind(const std::string& contentType, const Url& url) {
     auto type = lower(trimSpace(contentType.substr(0, contentType.find(';'))));
     if (type == "text/html" || type == "application/xhtml+xml") return DocumentKind::Html;
@@ -476,6 +497,7 @@ DocumentKind documentKind(const std::string& contentType, const Url& url) {
     return DocumentKind::Binary;
 }
 
+// HTML 呼叫 tokenizer，處理 base、src／href／style／srcset 等；CSS 呼叫 cssLinks；Binary 回傳空文件。
 ParsedDocument extractLinks(const std::string& source, DocumentKind kind, const Url& documentUrl) {
     ParsedDocument document;
     std::string base = documentUrl.str();
@@ -540,8 +562,10 @@ ParsedDocument extractLinks(const std::string& source, DocumentKind kind, const 
     return document;
 }
 
+// 從一般與內嵌引用中收集 resource URL，交給 downloader 排同深度工作。
 std::vector<std::string> resourceURLs(const ParsedDocument& document) {
     std::vector<std::string> result;
+    // 收集這組 references 中標記為資源的 URL，供管理層排入同深度工作。
     auto append = [&](const std::vector<LinkReference>& references) {
         for (const auto& reference : references) if (reference.resource) result.push_back(reference.url);
     };
@@ -550,6 +574,7 @@ std::vector<std::string> resourceURLs(const ParsedDocument& document) {
     return result;
 }
 
+// 收集標記 navigation 的連結；目前只有 a／area 的 href 參與一般深度遞迴。
 std::vector<std::string> pageURLs(const ParsedDocument& document) {
     std::vector<std::string> result;
     for (const auto& reference : document.references)
@@ -560,7 +585,9 @@ std::vector<std::string> pageURLs(const ParsedDocument& document) {
 namespace {
 struct Replacement { SourceRange range; std::string value; };
 
+// 依來源位置排序後組成新文字，拒絕重疊／越界替換；不靠不斷改變原字串的位置來替換。
 std::string replaceRanges(const std::string& source, std::vector<Replacement> replacements) {
+    // 排序 callback 比較來源起點，讓替換依原稿位置前進而不破壞後續座標。
     std::sort(replacements.begin(), replacements.end(), [](const auto& a, const auto& b) { return a.range.begin < b.range.begin; });
     std::string output;
     std::size_t position = 0;
@@ -576,6 +603,7 @@ std::string replaceRanges(const std::string& source, std::vector<Replacement> re
     return output;
 }
 
+// 重新編碼 HTML 屬性中的 &、引號、尖括號。
 std::string htmlEscape(const std::string& value) {
     std::string output;
     for (char c : value) {
@@ -589,6 +617,7 @@ std::string htmlEscape(const std::string& value) {
     return output;
 }
 
+// escape CSS 引號與反斜線。
 std::string cssQuote(const std::string& value, char quote) {
     std::string output;
     for (char c : value) {
@@ -599,9 +628,11 @@ std::string cssQuote(const std::string& value, char quote) {
 }
 } // namespace
 
+// 依成功檔案 mapping 產生相對路徑，改寫一般／內嵌引用，移除 base href 屬性，回傳新文字。
 std::string rewriteLinks(const std::string& source, const ParsedDocument& document,
                          const std::filesystem::path& localPath,
                          const std::map<std::string, std::filesystem::path>& completed) {
+    // 依成功物件對照表改寫單一引用，保留 fragment，並依 HTML／CSS 語法處理引號與跳脫。
     auto rewritten = [&](const LinkReference& link) {
         auto hash = link.url.find('#');
         auto target = link.url.substr(0, hash);

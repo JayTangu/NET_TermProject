@@ -19,6 +19,7 @@ constexpr std::size_t maxLineBytes = 8192;
 constexpr auto connectTimeout = std::chrono::seconds(10);
 constexpr auto ioTimeout = std::chrono::seconds(15);
 
+// 將操作名稱與 WSAGetLastError() 組成例外。
 std::runtime_error socketError(const std::string& action) {
     return std::runtime_error(action + " (Winsock error " + std::to_string(WSAGetLastError()) + ").");
 }
@@ -26,10 +27,15 @@ std::runtime_error socketError(const std::string& action) {
 class Socket {
 public:
     SOCKET value = INVALID_SOCKET;
+    // 若有有效 socket，自動 closesocket()。
     ~Socket() { if (value != INVALID_SOCKET) closesocket(value); }
+    // 建立尚未持有有效 socket 的管理物件。
     Socket() = default;
+    // 禁止複製此資源管理物件，避免重複持有並清理同一組資源。
     Socket(const Socket&) = delete;
+    // 禁止複製此資源管理物件，避免重複持有並清理同一組資源。
     Socket& operator=(const Socket&) = delete;
+    // 先關閉舊 socket，再接管新的 socket，供逐一嘗試伺服器位址使用。
     void reset(SOCKET next) {
         if (value != INVALID_SOCKET) closesocket(value);
         value = next;
@@ -52,6 +58,7 @@ void waitSocket(SOCKET socket, bool writing, Clock::time_point deadline,
     }
 }
 
+// 解析 DNS、逐一嘗試位址、建立 nonblocking TCP socket、等待連線結果並讀取 SO_ERROR。
 void connectServer(Socket& socket, const Url& url, const std::atomic<bool>& stop) {
     checkCancelled(stop);
     addrinfo hints{};
@@ -87,6 +94,7 @@ void connectServer(Socket& socket, const Url& url, const std::atomic<bool>& stop
                              " (Winsock error " + std::to_string(lastError) + ").");
 }
 
+// 自行產生 GET 與 CRLF；循環 send()，處理一次只送出部分資料。
 void sendRequest(SOCKET socket, const Url& url, const std::atomic<bool>& stop) {
     const std::string request = "GET " + url.target() + " HTTP/1.1\r\nHost: " + url.authority() +
         "\r\nConnection: close\r\nAccept-Encoding: identity\r\n\r\n";
@@ -108,8 +116,10 @@ void sendRequest(SOCKET socket, const Url& url, const std::atomic<bool>& stop) {
 // TCP 每次 recv 的邊界與 HTTP 無關；保留尚未消耗的 bytes。
 class Reader {
 public:
+    // 保存 socket 與停止旗標參考，準備 HTTP 接收緩衝區。
     Reader(SOCKET socket, const std::atomic<bool>& stop) : socket(socket), stop(stop) {}
 
+    // 從 buffer 找 CRLF；沒有完整行就繼續補資料，並檢查行長與截斷。
     std::string line(std::size_t limit = maxLineBytes) {
         while (true) {
             auto end = buffer.find("\r\n", offset);
@@ -124,6 +134,7 @@ public:
         }
     }
 
+    // 精確交付指定數量 bytes 給 body callback；提前關閉視為截斷。
     void exact(std::uint64_t size, const BodyCallback& sink) {
         while (size > 0) {
             checkCancelled(stop);
@@ -135,6 +146,7 @@ public:
         }
     }
 
+    // 沒有已知長度時，持續交付資料直到正常連線關閉。
     void toClose(const BodyCallback& sink) {
         do {
             checkCancelled(stop);
@@ -149,6 +161,7 @@ private:
     std::string buffer;
     std::size_t offset = 0;
 
+    // 移除已消耗資料、等待 socket 可讀、recv() 補進 buffer；正常關閉回傳 false，錯誤丟例外。
     bool fill() {
         buffer.erase(0, offset);
         offset = 0;
@@ -168,19 +181,23 @@ private:
     }
 };
 
+// 將 header 名稱等文字轉小寫。
 std::string lower(std::string value) {
     std::transform(value.begin(), value.end(), value.begin(),
                    [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
     return value;
 }
+// 去掉欄位值前後的空白與 tab。
 std::string trim(const std::string& value) {
     auto first = value.find_first_not_of(" \t");
     if (first == std::string::npos) return {};
     return value.substr(first, value.find_last_not_of(" \t") - first + 1);
 }
+// 判斷字元能否出現在 HTTP 欄位名稱。
 bool isToken(unsigned char c) {
     return std::isalnum(c) || std::string("!#$%&'*+-.^_`|~").find(c) != std::string::npos;
 }
+// 將 Name: value 拆成名稱和值，驗證字元、名稱轉小寫。
 std::pair<std::string, std::string> parseField(const std::string& line) {
     auto colon = line.find(':');
     if (colon == std::string::npos || colon == 0) throw std::runtime_error("Malformed HTTP field.");
@@ -193,6 +210,7 @@ std::pair<std::string, std::string> parseField(const std::string& line) {
     return {lower(line.substr(0, colon)), trim(line.substr(colon + 1))};
 }
 
+// 解析十進位 Content-Length 或十六進位 chunk size，檢查格式與溢位。
 std::uint64_t number(const std::string& value, unsigned base) {
     if (value.empty()) throw std::runtime_error("Empty HTTP length.");
     std::uint64_t result = 0;
@@ -216,6 +234,7 @@ struct Headers {
     bool chunked = false;
 };
 
+// 解析狀態行與 header，處理暫時性 1xx、大小上限、重複欄位與 framing 歧義。內部 Headers 保存解析結果。
 Headers readHeaders(Reader& reader) {
     std::size_t total = 0;
     for (int interim = 0; interim <= 10; ++interim) {
@@ -263,6 +282,7 @@ Headers readHeaders(Reader& reader) {
     throw std::runtime_error("Too many interim HTTP responses.");
 }
 
+// 解析每段 chunk size、body、CRLF，直到 0 chunk 與 trailer；只將真正內容交給 sink。
 void readChunked(Reader& reader, const BodyCallback& sink) {
     while (true) {
         auto line = reader.line();
@@ -288,19 +308,23 @@ void readChunked(Reader& reader, const BodyCallback& sink) {
         }
         reader.exact(size, sink);
         std::string ending;
+        // 收集 chunk body 後的兩個 bytes，交由下一行驗證是否為必要的 CRLF。
         reader.exact(2, [&](const char* data, std::size_t count) { ending.append(data, count); });
         if (ending != "\r\n") throw std::runtime_error("Missing CRLF after HTTP chunk.");
     }
 }
 } // namespace
 
+// 呼叫 WSAStartup() 初始化 Winsock 2.2。
 WinsockSession::WinsockSession() {
     WSADATA data{};
     int result = WSAStartup(MAKEWORD(2, 2), &data);
     if (result != 0) throw std::runtime_error("WSAStartup failed (" + std::to_string(result) + ").");
 }
+// 以 WSACleanup() 清理 Winsock。
 WinsockSession::~WinsockSession() { WSACleanup(); }
 
+// 統籌連線、GET、header、redirect 與 body framing，呼叫外層提供的 callback，回傳 ResponseMeta。
 ResponseMeta downloadHTTP(const Url& initial, const std::atomic<bool>& stop,
                           const HeaderCallback& onHeader, const BodyCallback& onBody,
                           const std::function<void(const Url&)>& beforeRequest,

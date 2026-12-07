@@ -34,6 +34,7 @@ struct Reservation { std::string owner, claimant; };
 struct Deferred { std::string requested; std::vector<std::string> aliases; int depth; };
 } // namespace
 
+// 重建既有結果、派發工作、等待全部探索完成、整理深度、離線改寫，最後彙整結果。
 DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Progress& progress, TaskSession& session) {
     DownloadResult result;
     Url initial = parseURL(config.url);
@@ -51,8 +52,10 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
     std::map<std::string, Reservation> reservations;
     std::map<std::string, std::vector<Deferred>> waiters;
     std::exception_ptr fatal;
+    // 保存目前任務狀態、累積耗時與接收量；呼叫端須確保共用資料已同步。
     auto checkpoint = [&] { session.save(progress.snapshot().elapsed, previousReceived + result.receivedBytes); };
 
+    // 正規化 URL 並檢查外站政策；首次發現或深度降低時加入對應層的待處理佇列。
     auto schedule = [&](const std::string& reference, int depth) {
         try {
             Url url = parseURL(reference);
@@ -82,6 +85,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
         }
     };
 
+    // 依物件最小深度展開已解析文件；資源同層，允許的導覽連結加一層，避免重複展開。
     auto expand = [&](std::size_t index, int depth) {
         auto& object = objects[index];
         object.minDepth = std::min(object.minDepth, depth);
@@ -94,6 +98,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
             for (const auto& reference : pageURLs(object.document)) schedule(reference, object.minDepth + 1);
     };
 
+    // 將 redirect 別名指向同一物件，更新最小深度與持久化關係，再展開必要連結。
     auto recordAliases = [&](std::size_t index, const std::vector<std::string>& aliases, int depth) {
         int minimum = depth;
         for (const auto& alias : aliases) {
@@ -155,11 +160,13 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
     for (std::size_t i = 0; i < objects.size(); ++i) expand(i, saved.tasks.at(objects[i].progressURL).depth);
     checkpoint();
 
+    // 釋放指定 owner 持有的全部 URL 處理權，讓其他工作不再等待此 owner。
     auto release = [&](const std::string& owner) {
         for (auto it = reservations.begin(); it != reservations.end(); ) {
             if (it->second.owner == owner) it = reservations.erase(it); else ++it;
         }
     };
+    // 完成主工作與等待者的別名對照，處理連結展開後釋放 URL 處理權。
     auto finishAliases = [&](const std::string& owner, std::size_t index,
                              std::vector<std::string> aliases, int depth) {
         aliases.push_back(owner);
@@ -174,6 +181,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
         }
         release(owner);
     };
+    // 將 owner、redirect 前段及等待者標為失敗並釋放處理權；影響入口時中止任務。
     auto failOwner = [&](const std::string& owner, const std::vector<std::string>& aliases,
                          const std::string& reason) {
         std::set<std::string> affected{owner};
@@ -200,6 +208,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
         if (affected.count(initial.str())) throw std::runtime_error(reason);
     };
 
+    // 執行單一 URL 的下載工作，透過 HTTP callbacks 篩選、寫檔、更新狀態及協調 redirect。
     auto download = [&](const std::string& requested, int depth) {
         DownloadedObject object;
         object.progressURL = requested; object.storedDepth = depth;
@@ -207,11 +216,13 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
         DocumentKind kind = DocumentKind::Binary;
         std::string filterReason;
         std::uint64_t received = 0;
+        // 釋放尚未發布的下載暫存，並在管理鎖內移除對應的寫入中紀錄。
         auto discard = [&] {
             object.file.reset();
             std::lock_guard<std::mutex> lock(managerMutex);
             saved.tasks.at(requested).writing.reset();
         };
+        // 解析文件原稿；符合條件則發布正式檔，否則記錄篩除結果，再完成別名與新工作排程。
         auto saveObject = [&] {
             object.document = extractLinks(object.source, kind, parseURL(object.response.finalUrl));
             std::lock_guard<std::mutex> lock(managerMutex);
@@ -251,6 +262,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
                 checkpoint();
             }
             object.response = downloadHTTP(parseURL(requested), stop,
+                // Header callback：記錄回應並套用篩選，建立符合條件的暫存檔；文件仍需保留探索機會。
                 [&](const ResponseMeta& response) {
                     auto finalUrl = parseURL(response.finalUrl);
                     object.response = response;
@@ -271,6 +283,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
                     }
                     checkpoint();
                 },
+                // Body callback：累加流量、保留文件原稿並串流寫檔；超上限時依文件種類決定是否繼續探索。
                 [&](const char* data, std::size_t size) {
                     checkCancelled(stop);
                     received += size;
@@ -287,6 +300,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
                     }
                     if (object.file) object.file->write(data, size);
                 },
+                // Request callback：真正連線前查詢快取與 URL 處理權，避免 redirect 目標被重複下載。
                 [&](const Url& next) {
                     std::lock_guard<std::mutex> lock(managerMutex);
                     checkCancelled(stop);
@@ -351,6 +365,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
             auto layer = pending.begin();
             int depth = layer->first;
             auto batch = std::move(layer->second); pending.erase(layer);
+            // 每個 job 複製自己的 URL 與深度；致命例外保存至 fatal，並要求其他 worker 停止。
             for (const auto& requested : batch) workers.submit([&, requested, depth] {
                 try { download(requested, depth); }
                 catch (const Cancelled&) { stop.store(true); }
@@ -416,6 +431,7 @@ DownloadResult startDownload(const Config& config, std::atomic<bool>& stop, Prog
                 checkpoint();
             }
             checkCancelled(stop);
+            // 改寫 checkpoint callback：發布前記錄暫存身分與 ready，讓下次能恢復中斷的改寫。
             object.file->rewrite(rewritten, [&](const FileStamp& stamp, bool ready) {
                 auto part = object.file->path(); part += L".part";
                 task.writing = SavedWrite{session.record(part, stamp), task.file->path, WriteKind::Rewrite, ready};

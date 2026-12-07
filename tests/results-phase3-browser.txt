@@ -1,7 +1,0 @@
-Stage 3 offline browser validation - 2026-11-27 Asia/Taipei
-Edge headless with MAP * ~NOTFOUND; file:// pages only.
-PASS: loaded output_phase3\h_hsccl.mooo.com\f_index~f6beb155d290e60e5.htm through downloaded a[href] mapping.
-PASS: loaded output_phase3\h_hsccl.mooo.com\f_images~f688cb1124ba9a71f.htm through downloaded a[href] mapping.
-PASS: loaded output_phase3\h_hsccl.mooo.com\f_landscapes~f376ccd63ba30d637.htm through downloaded a[href] mapping.
-Screenshot: tests/offline-phase3-landscapes.png (generated for visual review).
-Visual review completed: all three landscape photos are visible in the offline screenshot.

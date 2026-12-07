@@ -12,6 +12,7 @@
 namespace fs = std::filesystem;
 
 namespace {
+// 將動作與 GetLastError() 組成例外。
 std::runtime_error fileError(const std::string& action) {
     return std::runtime_error(action + " (Windows error " + std::to_string(GetLastError()) + ").");
 }
@@ -33,6 +34,7 @@ std::string safeSegment(const std::string& input) {
     return result;
 }
 
+// 對正規化 URL 計算固定 FNV-1a 值，轉成十六進位字串，區分不同 query 等 URL。
 std::string urlId(const Url& url) {
     // 固定 FNV-1a，避免 std::hash 的實作差異；既有檔案一律拒絕覆寫。
     std::uint64_t hash = 14695981039346656037ULL;
@@ -42,6 +44,7 @@ std::string urlId(const Url& url) {
     return output.str();
 }
 
+// 建立 h_host/d_directory/f_name~f識別碼.ext；處理 index 名稱與 HTML／CSS 副檔名。
 fs::path relativePath(const Url& url, const std::string& contentType) {
     fs::path result("h_" + safeSegment(url.host) + (url.port == 80 ? "" : "~p" + std::to_string(url.port)));
     std::size_t position = 1;
@@ -72,6 +75,7 @@ fs::path relativePath(const Url& url, const std::string& contentType) {
 } // namespace
 
 namespace {
+// 檢查目錄、拒絕 reparse point，開啟目錄 handle、確認解析後位置，保留 handle 以限制目錄被搬移／刪除。輸出範圍外祖先有有限的 ACL 例外處理。
 void lockDirectory(std::vector<HANDLE>& directories, const fs::path& path, bool ancestorOnly = false) {
         DWORD attributes = GetFileAttributesW(path.c_str());
         if (attributes == INVALID_FILE_ATTRIBUTES) throw fileError("Cannot inspect output directory");
@@ -118,9 +122,11 @@ void lockDirectory(std::vector<HANDLE>& directories, const fs::path& path, bool 
         catch (...) { CloseHandle(handle); throw; }
     }
 
+// 反向關閉保留的目錄 handles。
 void closeDirectories(std::vector<HANDLE>& handles) {
     for (auto it = handles.rbegin(); it != handles.rend(); ++it) CloseHandle(*it);
 }
+// 沿磁碟根到父目錄逐層檢查／必要時建立目錄，並呼叫 lockDirectory()。
 void protectDirectories(std::vector<HANDLE>& handles, const fs::path& root, const fs::path& parent, bool create) {
     auto drive = root.root_name().wstring();
     if (drive.size() != 2 || drive[1] != L':') throw std::runtime_error("Output directory must be on a local Windows drive.");
@@ -155,12 +161,14 @@ struct FileDownload::Impl {
     bool replacing = false;
     BY_HANDLE_FILE_INFORMATION identity{};
 
+    // 關閉寫入 handle，清除仍由本物件持有的暫存路徑，再釋放目錄保護 handles。
     ~Impl() {
         if (file != INVALID_HANDLE_VALUE) CloseHandle(file);
         if (ownsPart) DeleteFileW(partPath.c_str());
         closeDirectories(directories);
     }
 
+    // 以 CREATE_NEW 建立獨占 .part；同名檔已存在就失敗，並重設接收量與指紋。
     void openPart() {
         file = CreateFileW(partPath.c_str(), GENERIC_WRITE | FILE_READ_ATTRIBUTES, 0, nullptr, CREATE_NEW,
                            FILE_ATTRIBUTE_NORMAL | FILE_FLAG_OPEN_REPARSE_POINT, nullptr);
@@ -170,6 +178,7 @@ struct FileDownload::Impl {
         hash = 14695981039346656037ULL;
     }
 
+    // 比對正式檔的 volume 與 file index；已被替換就拒絕後續改寫或搬移。
     void checkOwnedFile() {
         HANDLE handle = CreateFileW(finalPath.c_str(), FILE_READ_ATTRIBUTES, FILE_SHARE_READ, nullptr,
                                     OPEN_EXISTING, FILE_FLAG_OPEN_REPARSE_POINT, nullptr);
@@ -186,9 +195,11 @@ struct FileDownload::Impl {
 
 };
 
+// 設定檔案角色與安全保存路徑，保護父目錄；新下載建立獨占暫存，恢復模式沿用正式檔。
 FileDownload::FileDownload(const fs::path& outputDir, const Url& url, const std::string& contentType, StoredFile role)
     : FileDownload(outputDir, url, contentType, role, true) {}
 
+// 設定檔案角色與安全保存路徑，保護父目錄；新下載建立獨占暫存，恢復模式沿用正式檔。
 FileDownload::FileDownload(const fs::path& outputDir, const Url& url, const std::string& contentType, StoredFile role, bool createNew)
     : impl(std::make_unique<Impl>()) {
     impl->url = url;
@@ -219,8 +230,10 @@ FileDownload::FileDownload(const fs::path& outputDir, const Url& url, const std:
     if (createNew) impl->openPart();
 }
 
+// 釋放實作物件，由其解構流程清理檔案 handle、未發布暫存及目錄 handles。
 FileDownload::~FileDownload() = default;
 
+// 循環寫入指定長度的二進位資料至 .part，累計接收量與內容指紋，並檢查容量溢位。
 void FileDownload::write(const char* data, std::size_t size) {
     if (impl->received > std::numeric_limits<std::uint64_t>::max() - size)
         throw std::runtime_error("Downloaded byte count overflow.");
@@ -236,6 +249,7 @@ void FileDownload::write(const char* data, std::size_t size) {
     }
 }
 
+// Flush、取得檔案身分、關閉 .part handle，再 rename 成正式檔；更新完成狀態。首次發布不允許覆寫。
 void FileDownload::commit() {
     if (!FlushFileBuffers(impl->file)) throw fileError("Cannot flush downloaded file");
     BY_HANDLE_FILE_INFORMATION nextIdentity{};
@@ -256,6 +270,7 @@ void FileDownload::commit() {
     impl->publishedHash = impl->hash;
 }
 
+// 僅對已完成且持有的檔案改寫：驗證身分、建立新 .part、在關鍵點呼叫 checkpoint、寫入並 commit。
 void FileDownload::rewrite(const std::string& content, const std::function<void(const FileStamp&, bool)>& checkpoint) {
     if (!impl->completed || impl->ownsPart) throw std::runtime_error("Only a completed owned file can be rewritten.");
     impl->checkOwnedFile();
@@ -267,6 +282,7 @@ void FileDownload::rewrite(const std::string& content, const std::function<void(
     commit();
 }
 
+// 把已完成檔移到新的深度根目錄；先驗證原檔、保護目的路徑，不重新從網路下載。
 void FileDownload::relocate(const fs::path& outputDir) {
     if (!impl->completed || impl->ownsPart) throw std::runtime_error("Only a completed owned file can be relocated.");
     impl->checkOwnedFile();
@@ -289,14 +305,18 @@ void FileDownload::relocate(const fs::path& outputDir) {
     impl.swap(destination.impl);
 }
 
+// 回傳正式檔路徑。
 const fs::path& FileDownload::path() const { return impl->finalPath; }
+// 完成後回傳正式檔容量；尚未完成則回傳目前暫存接收量。改寫中仍可保留舊正式檔容量的意義。
 std::uint64_t FileDownload::bytes() const { return impl->completed ? impl->publishedBytes : impl->received; }
 
+// 比較 volume、file index；要求內容檢查時再比較大小與指紋。
 bool sameFile(const FileStamp& a, const FileStamp& b, bool checkContent) {
     return a.volume == b.volume && a.indexHigh == b.indexHigh && a.indexLow == b.indexLow &&
            (!checkContent || (a.size == b.size && a.hash == b.hash));
 }
 
+// 純粹計算正式檔或 .download_sources/...original 的絕對路徑。
 fs::path storedPath(const fs::path& directory, const Url& url, const std::string& contentType, StoredFile role) {
     auto relative = relativePath(url, contentType);
     if (role == StoredFile::Original) { relative = fs::path(".download_sources") / relative; relative += L".original"; }
@@ -306,13 +326,16 @@ fs::path storedPath(const fs::path& directory, const Url& url, const std::string
 namespace {
 struct Handle {
     HANDLE value = INVALID_HANDLE_VALUE;
+    // 離開作用域時關閉有效的 Windows handle，避免例外路徑洩漏資源。
     ~Handle() { if (value != INVALID_HANDLE_VALUE) CloseHandle(value); }
 };
 struct DirectoryGuard {
     std::vector<HANDLE> handles;
+    // 離開作用域時釋放所持有的全部目錄 handles。
     ~DirectoryGuard() { closeDirectories(handles); }
 };
 
+// 從 handle 取得檔案身分與大小；要求內容指紋時，從檔頭讀完整內容計算。拒絕目錄與 reparse point。
 FileStamp handleStamp(HANDLE handle, bool hashContent) {
     BY_HANDLE_FILE_INFORMATION info{};
     if (!GetFileInformationByHandle(handle, &info)) throw fileError("Cannot inspect managed file");
@@ -334,6 +357,7 @@ FileStamp handleStamp(HANDLE handle, bool hashContent) {
     return result;
 }
 
+// 檢查受管理相對路徑，拒絕根路徑、.、.. 與危險片段，再接到輸出根目錄。
 fs::path checkedPath(const fs::path& root, const fs::path& relative) {
     if (relative.empty() || relative.has_root_path()) throw std::runtime_error("Invalid managed relative path.");
     for (const auto& part : relative) {
@@ -345,6 +369,7 @@ fs::path checkedPath(const fs::path& root, const fs::path& relative) {
     return root / relative;
 }
 
+// 判斷是否確實不存在；權限等其他錯誤不能假裝成不存在。
 bool missing(const fs::path& path) {
     if (GetFileAttributesW(path.c_str()) != INVALID_FILE_ATTRIBUTES) return false;
     DWORD error = GetLastError();
@@ -352,6 +377,7 @@ bool missing(const fs::path& path) {
     throw fileError("Cannot inspect managed path");
 }
 
+// 逐層檢查受管理父目錄是否存在，並拒絕非目錄或 reparse point。
 bool parentsExist(const fs::path& root, const fs::path& parent) {
     fs::path current = root;
     auto relative = parent.lexically_relative(root);
@@ -367,6 +393,7 @@ bool parentsExist(const fs::path& root, const fs::path& parent) {
 }
 } // namespace
 
+// 取得目前 .part 或正式檔的身分、長度與指紋，供 manifest 記錄。
 FileStamp FileDownload::stamp() const {
     auto result = impl->ownsPart ? handleStamp(impl->file, false) : FileStamp{};
     if (!impl->ownsPart) {
@@ -381,6 +408,7 @@ FileStamp FileDownload::stamp() const {
     return result;
 }
 
+// 開啟既有正式檔並完整驗證 stamp，建立可繼續參與離線改寫／搬移的 FileDownload 物件。
 std::unique_ptr<FileDownload> FileDownload::restore(const fs::path& outputDir, const Url& url,
         const std::string& contentType, const FileStamp& expected, StoredFile role) {
     auto file = std::unique_ptr<FileDownload>(new FileDownload(outputDir, url, contentType, role, false));
@@ -405,6 +433,7 @@ struct StateFile::Impl {
     unsigned counter = 0;
 };
 
+// 保護輸出根目錄並取得獨占任務鎖，避免兩個程序同時改寫同一任務。
 StateFile::StateFile(const fs::path& outputDir) : impl(std::make_unique<Impl>()) {
     impl->root = fs::absolute(outputDir).lexically_normal();
     while (impl->root.has_relative_path() && impl->root.filename().empty()) impl->root = impl->root.parent_path();
@@ -415,10 +444,14 @@ StateFile::StateFile(const fs::path& outputDir) : impl(std::make_unique<Impl>())
     if (impl->lock.value == INVALID_HANDLE_VALUE)
         throw std::runtime_error("Cannot lock this output directory; another task or an existing .download_lock prevents use.");
 }
+// 釋放任務鎖與目錄保護 handles；鎖檔由 Windows 在關閉時移除。
 StateFile::~StateFile() = default;
+// 回傳輸出根目錄。
 const fs::path& StateFile::root() const { return impl->root; }
+// 判斷 .download_state.txt 是否存在。
 bool StateFile::exists() const { return !missing(impl->root / L".download_state.txt"); }
 
+// 安全開啟並取得檔案 stamp；不存在回傳 nullopt，其他異常回報錯誤。
 std::optional<FileStamp> StateFile::inspect(const fs::path& relative) const {
     auto path = checkedPath(impl->root, relative);
     if (!parentsExist(impl->root, path.parent_path())) return std::nullopt;
@@ -432,6 +465,7 @@ std::optional<FileStamp> StateFile::inspect(const fs::path& relative) const {
     return handleStamp(handle.value, true);
 }
 
+// 安全讀取受管理路徑的全部 bytes，供原稿／改寫比對等使用。
 std::string StateFile::readFile(const fs::path& relative) const {
     auto path = checkedPath(impl->root, relative);
     DirectoryGuard parents;
@@ -449,11 +483,13 @@ std::string StateFile::readFile(const fs::path& relative) const {
     } while (count);
     return text;
 }
+// 記住目前狀態檔 stamp，再讀取狀態文字，方便後續確認沒有被外部替換。
 std::string StateFile::read() const {
     impl->stateStamp = inspect(L".download_state.txt");
     return readFile(L".download_state.txt");
 }
 
+// 驗證舊 state，建立獨特 .tmp，完整寫入、Flush，再替換正式 state。失敗清除本次暫存。
 void StateFile::write(const std::string& text) {
     auto old = inspect(L".download_state.txt");
     if (old.has_value() != impl->stateStamp.has_value() || (old && !sameFile(*old, *impl->stateStamp)))
@@ -489,6 +525,7 @@ void StateFile::write(const std::string& text) {
     }
 }
 
+// 開啟實際檔案、驗證身分與必要的內容，再透過 handle 刪除；未完成暫存可以只驗身分。
 void StateFile::remove(const fs::path& relative, const FileStamp& expected, bool complete) {
     auto path = checkedPath(impl->root, relative);
     if (!parentsExist(impl->root, path.parent_path())) return;

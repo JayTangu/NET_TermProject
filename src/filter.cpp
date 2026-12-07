@@ -5,12 +5,14 @@
 #include <map>
 
 namespace {
+// 將類型與單位文字轉小寫。
 std::string lower(std::string value) {
     std::transform(value.begin(), value.end(), value.begin(), [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
     return value;
 }
 }
 
+// 移除開頭的點、轉小寫，將 jpeg→jpg、htm→html、all→空字串；檢查長度與字元。
 std::string normalizeFileType(std::string type) {
     type = lower(type);
     if (!type.empty() && type[0] == '.') type.erase(0, 1);
@@ -22,6 +24,7 @@ std::string normalizeFileType(std::string type) {
     return type;
 }
 
+// 解析整數與 B／KB／MB／GB 單位，KB=1024，檢查數值與乘法溢位，回傳 bytes。
 std::uint64_t parseSize(const std::string& text) {
     std::uint64_t value = 0;
     std::size_t position = 0;
@@ -42,6 +45,7 @@ std::uint64_t parseSize(const std::string& text) {
     return value * factor;
 }
 
+// 無類型條件就通過；先查 Content-Type 對照表，無對應時以 URL 副檔名輔助。
 bool matchesType(const Config& config, const ResponseMeta& response, const Url& url) {
     if (config.fileType.empty()) return true;
     static const std::map<std::string, std::string> types = {
@@ -64,6 +68,7 @@ bool matchesType(const Config& config, const ResponseMeta& response, const Url& 
     catch (const std::runtime_error&) { return false; }
 }
 
+// 同時檢查 size > minSize 與 size <= maxSize，未設定的一邊不限制。
 bool matchesSize(const Config& config, std::uint64_t size) {
     return (!config.minSize || size > *config.minSize) && (!config.maxSize || size <= *config.maxSize);
 }

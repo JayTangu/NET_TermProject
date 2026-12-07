@@ -68,6 +68,7 @@ struct ResponseMeta {
 // 存檔及等待 worker 的工作仍由正常管理流程完成，不在 console handler 裡執行。
 class Cancelled : public std::runtime_error {
 public:
+    // 建立取消例外的說明文字；用例外讓深層下載流程返回外層清理。
     Cancelled() : std::runtime_error("Download cancelled; incomplete file removed.") {}
 };
 

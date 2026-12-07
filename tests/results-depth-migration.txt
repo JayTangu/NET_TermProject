@@ -1,4 +1,0 @@
-﻿Actual-depth layout migration - 2026-11-27 Asia/Taipei
-Old output folders preserved as complete backups before rebuilding.
-PASS: output -> .previous_layout/output; 0 files preserved with matching SHA-256.
-PASS: new_downloads -> .previous_layout/new_downloads; 23 files preserved with matching SHA-256.
